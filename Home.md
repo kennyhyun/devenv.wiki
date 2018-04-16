@@ -8,9 +8,9 @@ Windows 10 + Linux WSL
   - ctags
   - typescript
   - es6
+
 - tmux
   - override prefix from b to a
-
 ```
 unbind C-b
 set -g prefix C-a
