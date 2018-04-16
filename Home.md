@@ -1,6 +1,7 @@
 Windows 10 + Linux WSL
 
 - Setting WSL
+- zsh
 - [vim8](vim)
   - syntastic
   - ~~you complete me~~ deoplete
