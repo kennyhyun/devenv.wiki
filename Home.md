@@ -15,6 +15,7 @@ unbind C-b
 set -g prefix C-a
 bind C-a send-prefix
 ```
+
   - add shortcut to switch window
 ```
 bind -n S-Left  previous-window
