@@ -1,7 +1,7 @@
 Windows 10 + Linux WSL
 
 - Setting WSL
-- [vim8](https://github.com/kennyhyun/devenv/wiki/vim)
+- [vim8](vim)
   - syntastic
   - ~~you complete me~~ deoplete
   - vim-plug
