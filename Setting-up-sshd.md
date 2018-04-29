@@ -1,6 +1,6 @@
-## install sshd to Ubuntu
+## Install sshd to Ubuntu
 
-### uninstall existing sshd and install new with apt as a service
+### Uninstall existing sshd and install new with apt as a service
 
 ```
 sudo apt remove openssh-server
@@ -10,7 +10,7 @@ sudo apt remove openssh-server
 sudo apt install openssh-server
 ```
 
-### change sshd port and etc
+### Change sshd port and etc
 
 Edit the `/etc/ssh/sshd_config` with `sudo` as the following
 
@@ -30,7 +30,7 @@ sudo service ssh --full-restart
 #sudo service ssh start
 #```
 
-### configure the ssh server to start without requiring password
+### Configure the ssh server to start without requiring password
 
 this will show you up the file editor
 
@@ -47,9 +47,9 @@ add this line to the end of the file
 save and quit
 
 
-## make sshd starting as a startup app in Windows
+## Make sshd starting as a startup app in Windows
 
-### create a vbs script
+### Create a vbs script
 
 open notepad by Winkey + R and type notepad
 
@@ -72,7 +72,7 @@ Set WinScriptHost = Nothing
 don't forget to change `xxx` to the windows user
 
 
-### register it as a startup program
+### Register it as a startup program
 
 1. Winkey + s and type `shell:startup` to open Startup programs folder
 
@@ -81,4 +81,4 @@ don't forget to change `xxx` to the windows user
 
 ## Next
 
-Let's try [login to sshd]()
+Let's try [login to sshd](Install-terminal-and-useful-tools)
