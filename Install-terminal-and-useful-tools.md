@@ -1,14 +1,24 @@
-## install ssh client
+## Install ssh client
 
 I like Kitty rather than putty
 
 use your best terminal
 
-localhost:2222
+https://www.putty.org/
 
-don't forget connect to port `2222`
+http://www.9bis.net/kitty/
 
-and try reboot and do the same to make sure sshd has automatically started up
+
+### try login
+
+connect to localhost:2222
+
+Don't forget we have set the port as `2222`
+
+If it fails, make sure sshd is running
+
+If it goes well, try reboot and do the same to make sure sshd has automatically started up
+
 
 ## install zsh and ohmyzsh
 
