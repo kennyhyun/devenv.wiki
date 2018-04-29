@@ -15,9 +15,9 @@ connect to localhost:2222
 
 Don't forget we have set the port as `2222`
 
-If it fails, make sure sshd is running
+Try reboot and do the same to make sure sshd has automatically started up
 
-If it goes well, try reboot and do the same to make sure sshd has automatically started up
+If it fails, make sure sshd is running
 
 
 ## Install zsh and ohmyzsh
