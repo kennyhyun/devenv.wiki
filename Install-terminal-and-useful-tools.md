@@ -26,7 +26,7 @@ If it goes well, try reboot and do the same to make sure sshd has automatically 
 
 I recommend override keys
 
-Create/edit `~/.tmux.conf` and if you already started tmux `^b:so ~/.tmux.conf`
+Create/edit `~/.tmux.conf` as following and if you already started tmux `^b:so ~/.tmux.conf`
 
 
 - override prefix from b to a
