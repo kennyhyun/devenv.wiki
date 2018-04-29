@@ -30,14 +30,15 @@ Create/edit `~/.tmux.conf` and if you already started tmux `^b:so ~/.tmux.conf`
 
 
 - override prefix from b to a
-  ```
+```
   unbind C-b
   set -g prefix C-a
   bind C-a send-prefix
- ```
+```
+
 - add shortcut to switch window
-  ```
+```
   bind -n S-Left  previous-window
   bind -n S-Right next-window
-  ```
+```
 
