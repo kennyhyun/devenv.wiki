@@ -19,6 +19,8 @@ If it fails, make sure sshd is running
 
 If it goes well, try reboot and do the same to make sure sshd has automatically started up
 
-
 ## install zsh and ohmyzsh
+
+
+## install tmux
 
