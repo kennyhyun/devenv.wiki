@@ -35,7 +35,7 @@ $ sudo apt remove openssh-server
 $
 ```
 
-All good! but as soon as you close the ubuntu terminal, sshd will be also stop.
+All good! but as soon as you close the ubuntu terminal, sshd will be also stopped.
 We will work around this by running sshd as a startup program in Windows
 
 ### Configure the ssh server to start without requiring password
