@@ -26,7 +26,7 @@ Change `PasswordAuthentication` to `yes`. This can be changed back to no if ssh 
 
 save and quit
 
-### restart sshd
+### Check sshd restarts
 
 ```
 $ sudo apt remove openssh-server
@@ -35,6 +35,8 @@ $ sudo apt remove openssh-server
 $
 ```
 
+All good! but as soon as you close the ubuntu terminal, sshd will be also stop.
+We will work around this by running sshd as a startup program in Windows
 
 ### Configure the ssh server to start without requiring password
 
