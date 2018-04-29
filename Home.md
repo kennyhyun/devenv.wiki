@@ -1,6 +1,6 @@
 Windows 10 + Linux WSL
 
-- Setting WSL
+- [Setting Ubuntu up](Setting-Ubuntu-up)
 - zsh
 - [vim8](vim)
   - syntastic
