@@ -19,7 +19,9 @@ sudo apt install openssh-server
 Edit the `/etc/ssh/sshd_config` with `sudo` as the following
 
 Change `Port` to `2222` (or any other port above 1000)
+
 Change `UsePrivilegeSeparation` to `no`
+
 Change `PasswordAuthentication` to `yes`. This can be changed back to no if ssh keys are setup.
 
 save and quit
