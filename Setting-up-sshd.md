@@ -24,6 +24,16 @@ Change `PasswordAuthentication` to `yes`. This can be changed back to no if ssh 
 
 save and quit
 
+### restart sshd
+
+```
+$ sudo apt remove openssh-server
+ * Stopping OpenBSD Secure Shell server sshd                                                                     [ OK ]
+ * Starting OpenBSD Secure Shell server sshd                                                                     [ OK ]
+$
+```
+
+
 ### Configure the ssh server to start without requiring password
 
 this will show you up the file editor
