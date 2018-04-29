@@ -9,7 +9,7 @@ https://www.putty.org/
 http://www.9bis.net/kitty/
 
 
-### try login
+### Try login
 
 connect to localhost:2222
 
@@ -19,7 +19,37 @@ If it fails, make sure sshd is running
 
 If it goes well, try reboot and do the same to make sure sshd has automatically started up
 
-## install zsh and ohmyzsh
+
+## Install zsh and ohmyzsh
+
+ohmyzsh just makes your life easier
+
+https://github.com/robbyrussell/oh-my-zsh/wiki/Installing-ZSH
+
+
+### install zsh by apt
+
+```
+sudo apt install zsh
+```
+
+### make default
+
+```
+chsh -s $(which zsh)
+```
+
+try reconnect to see zsh is active
+
+(choose 0 if you see some questions for now)
+
+### install ohmyzsh
+
+```
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+```
+
+
 
 
 ## Setup tmux
