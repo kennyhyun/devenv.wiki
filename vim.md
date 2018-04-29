@@ -27,7 +27,10 @@ curl -fLo ~/.vim/autoload/plug.vim --create-dirs \
 set encoding=utf-8
 set expandtab tabstop=2 shiftwidth=2 smarttab
 
-syntax enable
+" Display status line always
+set laststatus=2
+
+set backupdir=~/.vim/.backup//,../.backup,.,/tmp
 
 
 " Specify a directory for plugins
@@ -51,24 +54,6 @@ let g:deoplete#enable_at_startup = 1
 " Initialize plugin system
 call plug#end()
 
-
-
-
-
-set tags=./tags,../tags,../../tags,../../../tags,tags;$HOME
-let python_highlight_all=1
-
-set backupdir=~/.vim/.backup//,../.backup,.,/tmp
-set background=dark
-"let g:solarized_termcolors=256
-"colorscheme solarized8_dark "solarized
-colorscheme solarized
-set laststatus=2
-au BufRead,BufNewFile *.ts,*.tsx    set filetype=typescript
-au BufRead,BufNewFile *.coffee    set filetype=coffee
-set nocompatible              " be iMproved, required
-filetype off                  " required
-
 ```
 
 #### plugins
@@ -77,3 +62,13 @@ filetype off                  " required
   gives autoindent and so on
 - https://github.com/Shougo/deoplete.nvim
   gives autocomplete
+
+
+
+## For Node developer
+
+- https://github.com/carlitux/deoplete-ternjs
+- https://github.com/w0rp/ale
+
+
+https://hackernoon.com/5-vim-plugins-i-cant-live-without-for-javascript-development-f7e98f98e8d5
