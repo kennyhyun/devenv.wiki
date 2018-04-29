@@ -1,6 +1,10 @@
 ## Install sshd to Ubuntu
 
-### Uninstall existing sshd and install new with apt as a service
+### Uninstall existing sshd and install new with apt
+
+```
+sudo apt update
+```
 
 ```
 sudo apt remove openssh-server
@@ -20,16 +24,6 @@ Change `PasswordAuthentication` to `yes`. This can be changed back to no if ssh 
 
 save and quit
 
-### Restart sshd
-
-```
-sudo service ssh --full-restart
-```
-
-#```
-#sudo service ssh start
-#```
-
 ### Configure the ssh server to start without requiring password
 
 this will show you up the file editor
@@ -48,6 +42,7 @@ save and quit
 
 
 ## Make sshd starting as a startup app in Windows
+
 
 ### Create a vbs script
 
@@ -74,10 +69,14 @@ don't forget to change `xxx` to the windows user
 
 ### Register it as a startup program
 
-1. Winkey + s and type `shell:startup` to open Startup programs folder
+1. Winkey + R and type `shell:startup` to open Startup programs folder
 
 2. move or copy the vbs file into the folder
 
+
+### start the server
+
+Double click `sshd.vbs` in the Startup programs folder
 
 ## Next
 
