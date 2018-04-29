@@ -4,6 +4,9 @@
 
 ```
 sudo apt remove openssh-server
+```
+
+```
 sudo apt install openssh-server
 ```
 
@@ -56,12 +59,22 @@ copy following line
 C:\Windows\System32\bash.exe -c "sudo /usr/sbin/sshd -D"
 ```
 
-save it to \Users\xxx\sshd.bat where xxx is your windows user
+save it to `\Users\xxx\sshd.bat` where `xxx` is your windows user
 
+open new notepad and paste
+
+```
+Set WinScriptHost = CreateObject("WScript.Shell")
+WinScriptHost.Run Chr(34) & "C:\Users\xxx\sshd.bat" & Chr(34), 0
+Set WinScriptHost = Nothing
+```
+
+don't forget to change `xxx` to the windows user
 
 
 ### register it as a startup program
 
-1. Winkey + r and type `shell:startup` to open Startup programs folder
+1. Winkey + s and type `shell:startup` to open Startup programs folder
 
-2. copy the vbs file into the folder
+2. move or copy the vbs file into the folder
+
