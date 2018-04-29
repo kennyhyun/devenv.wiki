@@ -1,7 +1,9 @@
 Windows 10 + Linux WSL
 
 - [Setting Ubuntu up](Setting-Ubuntu-up)
-- zsh
+- [Setting up sshd](Setting-up-sshd)
+- [Install terminal and useful tools](Install-terminal-and-useful-tools)
+- [Install node for developing 
 - [vim8](vim)
   - syntastic
   - ~~you complete me~~ deoplete
