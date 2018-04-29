@@ -10,7 +10,7 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-L
 
 ## Install Ubuntu
 
-1. Winkey + s and type store and click `Microsoft Store`
+1. push Winkey once and type store and click `Microsoft Store`
 
 2. search for Ubuntu
 
@@ -26,9 +26,12 @@ put user name and password as prompted
 
 ```
 sudo apt update
+```
+```
 sudo apt upgrade
 ```
 
+You can access windows c drive in Ubuntu /mnt/c/
 
 ## Next
 
