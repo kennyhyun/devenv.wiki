@@ -17,7 +17,7 @@ Don't forget we have set the port as `2222`
 
 Try reboot and do the same to make sure sshd has automatically started up
 
-If it fails, make sure sshd is running
+If any of those fails, make sure sshd is running
 
 
 ## Install zsh and ohmyzsh
