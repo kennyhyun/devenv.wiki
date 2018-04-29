@@ -28,8 +28,8 @@ save and quit
 
 ```
 $ sudo apt remove openssh-server
- * Stopping OpenBSD Secure Shell server sshd                                                                     [ OK ]
- * Starting OpenBSD Secure Shell server sshd                                                                     [ OK ]
+ * Stopping OpenBSD Secure Shell server sshd                   [ OK ]
+ * Starting OpenBSD Secure Shell server sshd                   [ OK ]
 $
 ```
 
