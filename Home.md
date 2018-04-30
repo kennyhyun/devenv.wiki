@@ -16,3 +16,4 @@ Windows 10 + Linux WSL
   - es6
 - [Tips](Tips)
   - Windows defender
+- [Git config](Git-config)
