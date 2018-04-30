@@ -6,6 +6,7 @@ Windows 10 + Linux WSL
   - zsh
   - ohmyzsh
   - tmux
+- [Ubuntu Development tools](Ubuntu-Development-tools)
 - [For Node developers](For-Node-developers)
 - [vim8](vim)
   - syntastic
