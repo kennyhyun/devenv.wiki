@@ -1,3 +1,9 @@
+You can run any linux binary compiled for x86_64,
+but not for system programs like kenel modules, driver, and file system.
+
+any program runs with console and if the console 
+
+
 ## turn on WSL
 
 1. Winkey + x and click `Windows PowerShell (Admin)` and run:
@@ -31,7 +37,12 @@ sudo apt update
 sudo apt upgrade
 ```
 
-You can access windows c drive in Ubuntu /mnt/c/
+
+## Using file system
+
+The root file system is actually Windows file system.
+But even if you want to use windows filesystem like c:/Users it can be accessed by mounted folder in /mnt/c/Users.
+
 
 ## Next
 
@@ -40,3 +51,10 @@ But we can install sshd as a startup program
 and using tmux, we can make the session non-stopping
 so it would be quite like a unbuntu server.
 Let's install sshd
+
+
+
+
+## Links
+
+https://tutorials.ubuntu.com/tutorial/tutorial-ubuntu-on-windows
