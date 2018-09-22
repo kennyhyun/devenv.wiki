@@ -1,8 +1,9 @@
 You can run any linux binary compiled for x86_64,
 but not for system programs like kenel modules, driver, and file system.
 
-any program runs with console and if the console 
-
+any program runs with bash progrma and if the bash process ends, the program also ends.
+but you can any apps with bash headless, with script host, do if you run sshd with bash, headless, it works like a daemon.
+see [details here](Setting-up-sshd)
 
 ## turn on WSL
 
