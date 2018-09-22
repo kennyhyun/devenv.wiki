@@ -3,7 +3,7 @@ but not for system programs like kenel modules, driver, and file system.
 
 any program runs with bash progrma and if the bash process ends, the program also ends.
 but you can any apps with bash headless, with script host, do if you run sshd with bash, headless, it works like a daemon.
-see [details here](Setting-up-sshd)
+You can see [details on launching sshd here](Setting-up-sshd)
 
 ## turn on WSL
 
