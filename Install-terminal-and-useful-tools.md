@@ -92,10 +92,10 @@ tmux has-session -t $SESSIONNAME &> /dev/null
 if [ $? != 0 ];then
     tmux new-session -s $SESSIONNAME -d
     tmux send-keys -t $SESSIONNAME "cd /home/xxxx/Projects/sample" C-m
-    tmux send-keys -t $SESSIONNAME "nvm use --delete-prefix v8.9.4" C-m
-    tmux new-window -t $SESSIONNAME \; send-keys "cd /home/xxxx/Projects/sample/imports" Enter "nvm use --delete-prefix v8.9.4" Enter
-    tmux new-window -t $SESSIONNAME \; send-keys "cd /home/xxxx/Projects/sample/src" Enter "nvm use --delete-prefix v8.9.4" Enter
-    tmux new-window -t $SESSIONNAME \; send-keys "nvm use --delete-prefix v8.9.4" Enter
+    tmux send-keys -t $SESSIONNAME "nvm use --delete-prefix 8" C-m
+    tmux new-window -t $SESSIONNAME \; send-keys "cd /home/xxxx/Projects/sample/imports" Enter "nvm use --delete-prefix 8" Enter
+    tmux new-window -t $SESSIONNAME \; send-keys "cd /home/xxxx/Projects/sample/src" Enter "nvm use --delete-prefix 8" Enter
+    tmux new-window -t $SESSIONNAME \; send-keys "nvm use --delete-prefix 8" Enter
 fi
 
 tmux attach -t $SESSIONNAME
