@@ -80,6 +80,7 @@ Set WinScriptHost = Nothing
 
 don't forget to change `xxx` to the windows user
 
+save it to `\Users\xxx\sshd.vbs`
 
 ### Register it as a startup program
 
