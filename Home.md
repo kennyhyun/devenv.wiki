@@ -1,6 +1,6 @@
 Windows 10 + Linux WSL
 
-- [Setting Ubuntu up](Setting-Ubuntu-up)
+- [Setting up Ubuntu fow Windows](Setting-up-Ubuntu-fow-Windows)
 - [Setting up sshd](Setting-up-sshd)
 - [Install terminal and useful tools](Install-terminal-and-useful-tools)
   - zsh
