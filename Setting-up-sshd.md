@@ -31,12 +31,9 @@ for ubuntu1804, `sudo mkdir /run/sshd` is required
 ### Check sshd restarts
 
 ```
-$ sudo apt remove openssh-server
- * Stopping OpenBSD Secure Shell server sshd                   [ OK ]
- * Starting OpenBSD Secure Shell server sshd                   [ OK ]
-$
+$ sudo /usr/sbin/sshd -D
 ```
-
+If it is silient, server is up. Push ^c to stop the server.
 All good! but as soon as you close the ubuntu terminal, sshd will be also stopped.
 We will work around this by running sshd as a startup program in Windows
 
