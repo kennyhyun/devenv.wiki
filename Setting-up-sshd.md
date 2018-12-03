@@ -26,8 +26,6 @@ Change `PasswordAuthentication` to `yes`. This can be changed back to no if ssh 
 
 save and quit
 
-for ubuntu1804, `sudo mkdir /run/sshd` is required
-
 ### Check sshd restarts
 
 ```
@@ -48,7 +46,7 @@ sudo visudo
 add this line to the end of the file
 
 ```
-%sudo ALL=NOPASSWD: /usr/sbin/sshd
+%sudo ALL=NOPASSWD: /usr/sbin/sshd,/bin/mkdir
 ```
 
 save and quit
@@ -64,7 +62,7 @@ open notepad by Winkey + R and type notepad
 copy following line
 
 ```
-C:\Windows\System32\bash.exe -c "sudo /usr/sbin/sshd -D"
+C:\Windows\System32\bash.exe -c "sudo /bin/mkdir -p /run/sshd; sudo /usr/sbin/sshd -D"
 ```
 
 save it to `\Users\xxx\sshd.bat` where `xxx` is your windows user
