@@ -20,11 +20,13 @@ Edit the `/etc/ssh/sshd_config` with `sudo` as the following
 
 Change `Port` to `2222` (or any other port above 1000)
 
-Change `UsePrivilegeSeparation` to `no`
+Change `UsePrivilegeSeparation` to `no` ; this should not be done in ubuntu 1804
 
 Change `PasswordAuthentication` to `yes`. This can be changed back to no if ssh keys are setup.
 
 save and quit
+
+for ubuntu1804, `sudo mkdir /run/sshd` is required
 
 ### Check sshd restarts
 
